@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ar-condicionado e climatização HVAC</title>
+<meta name="description" content="Venda, projeto, instalação e manutenção de ar-condicionado e sistemas HVAC para casa, comércio e indústria.">
+<meta name="theme-color" content="#ffb27d">
+<link rel="icon" href="icone.svg">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo band">
+  <a class="marca" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="icone.svg#i"/></svg><span data-c="nome">Sua Empresa</span></a>
+  <nav id="menu" aria-label="Principal"><a href="#produtos">Produtos</a><a href="portfolio.html">Portfólio</a><a href="#calculadora">Calcular BTU</a><a href="chiller.html">Chiller</a><a href="#servicos">Serviços</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="btn escuro" href="#orcamento">Orçamento<span class="conta" hidden></span></a>
+  <button class="abrir" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 6h20M3 13h20M3 20h20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+</header>
+
+<main id="conteudo">
+<section class="hero">
+  <div class="band hero-txt">
+    <div>
+      <h1>Ar-condicionado e climatização para casa, comércio e indústria</h1>
+      <p>Do split do quarto ao chiller do hospital: equipamentos HVAC, projeto, instalação e manutenção com a mesma equipe.</p>
+      <div class="acoes"><a class="btn escuro" href="#orcamento">Pedir orçamento</a><a class="btn claro" href="#calculadora">Calcular o BTU ideal</a></div>
+    </div>
+    <div class="termostato">
+      <label for="temp">Ajuste o prédio</label>
+      <output id="tempv" for="temp">23 °C</output>
+      <input id="temp" type="range" min="17" max="30" value="23">
+      <span id="tempt">Confortável</span>
+    </div>
+  </div>
+  <svg class="cena" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Prédio em corte num dia quente, com split, cassete, duto, piso-teto, VRF e cortina de ar climatizando os ambientes">
+    <defs>
+      <linearGradient id="sol" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0b8"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+      <linearGradient id="vidro" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd9b5"/><stop offset="1" stop-color="#ffb07f"/></linearGradient>
+      <symbol id="cond" viewBox="0 0 60 70"><path d="M0 0h60v70H0z" fill="#fff"/><path d="M48 0h12v70H48z" fill="#cfdfe5"/><circle cx="25" cy="24" r="18" fill="#17384c"/><path d="M25 8v32M9 24h32M14 13l22 22M36 13L14 35" stroke="#9fc6d6" stroke-width="2"/><path d="M8 50h34M8 56h34M8 62h34" stroke="#7f9ba8" stroke-width="2.5"/></symbol>
+      <symbol id="pessoa" viewBox="0 0 30 80"><circle cx="15" cy="10" r="9" fill="#8a4a2f"/><path d="M3 44c0-16 4-23 12-23s12 7 12 23z" fill="currentColor"/><path d="M6 44h18l-2 36h-5l-2-26-2 26H8z" fill="#0b2233"/></symbol>
+    </defs>
+    <circle cx="1010" cy="120" r="84" fill="#ffe2a0" opacity=".45"/><circle cx="1010" cy="120" r="60" fill="url(#sol)"/>
+    <path d="M0 330h60v-70h70v40h50V200h90v100h60v200H0zM880 500V260h70v-50h80v90h50v-60h70v40h50v220z" fill="#f6925f" opacity=".45"/>
+    <path d="M0 400c90-50 190-40 330 10v90H0zM850 420c120-60 240-50 350-10v90H850z" fill="#dd6a42"/>
+    <!-- casa -->
+    <g><path d="M70 370h170v110H70z" fill="#fff3ea"/><path d="M190 370h50v110h-50z" fill="#eecbb0"/><path d="M50 374l105-74 105 74z" fill="#a83f2a"/><path d="M155 300l105 74h-70z" fill="#8b3021"/><path d="M95 396h46v38H95z" fill="#bfeaf2"/><path d="M118 396v38M95 415h46" stroke="#fff3ea" stroke-width="4"/><path d="M200 410h28v70h-28z" fill="#17384c"/><use href="#cond" x="24" y="438" width="36" height="42"/></g>
+    <!-- galpão com rooftop -->
+    <g><path d="M930 380h250v100H930z" fill="#fff3ea"/><path d="M1120 380h60v100h-60z" fill="#eecbb0"/><path d="M920 368h270v14H920z" fill="#17384c"/><path d="M960 412h70v68h-70z" fill="#93adb8"/><path d="M960 424h70M960 437h70M960 450h70M960 463h70" stroke="#7f9ba8" stroke-width="3"/><path d="M970 326h84v42h-84z" fill="#fff"/><path d="M1054 326h34l-8 42h-26z" fill="#cfdfe5"/><path d="M982 338h24M982 346h24M982 354h24" stroke="#7f9ba8" stroke-width="3"/><path d="M1016 326v-6h28v6z" fill="#17384c"/></g>
+    <!-- prédio -->
+    <path d="M860 124l26 14v342h-26z" fill="#b9512f"/>
+    <path d="M340 112h520v368H340z" fill="#fff"/>
+    <g class="salas"><path d="M352 126h242v106H352zM606 126h242v106H606zM352 244h242v106H352zM606 244h242v106H606zM352 362h496v112H352z"/></g>
+    <path d="M330 104h540v12H330z" fill="#17384c"/>
+    <!-- cobertura -->
+    <use href="#cond" x="640" y="34" width="60" height="70"/><use href="#cond" x="704" y="34" width="60" height="70"/><use href="#cond" x="768" y="34" width="60" height="70"/>
+    <path d="M640 92h-46v380" fill="none" stroke="#c8703f" stroke-width="5"/>
+    <!-- escritório -->
+    <path d="M436 126h74l8 9h-90z" fill="#fff"/><path d="M428 135h90v4h-90z" fill="#7f9ba8"/>
+    <path d="M364 150h44v44h-44zM538 150h44v44h-44z" fill="url(#vidro)"/>
+    <path d="M392 200h72v5h-72zM486 200h72v5h-72zM400 205h5v27h-5zM452 205h5v27h-5zM494 205h5v27h-5zM546 205h5v27h-5z" fill="#17384c"/><path d="M414 180h28v18h-28zM508 180h28v18h-28z" fill="#0b2233"/>
+    <use href="#pessoa" x="566" y="168" width="24" height="64" color="#ff6b35"/>
+    <!-- sala de reunião com duto -->
+    <path d="M606 130h242v18H606z" fill="#b9ccd4"/><path d="M606 130h242v5H606z" fill="#e4eef1"/><path d="M640 148h36v5h-36zM709 148h36v5h-36zM778 148h36v5h-36z" fill="#17384c"/>
+    <path d="M660 202h134v6H660zM722 208h10v24h-10z" fill="#17384c"/><use href="#pessoa" x="630" y="168" width="24" height="64" color="#0b7d99"/><use href="#pessoa" x="800" y="168" width="24" height="64" color="#ffb347"/>
+    <!-- quarto -->
+    <rect x="372" y="256" width="78" height="22" rx="5" fill="#fff"/><path d="M378 272h66l-4 4h-58z" fill="#17384c"/>
+    <path d="M500 262h72v50h-72z" fill="url(#vidro)"/><path d="M536 262v50" stroke="#fff" stroke-width="4"/>
+    <path d="M430 306h8v44h-8z" fill="#8b3021"/><path d="M438 326h132v24H438z" fill="#a83f2a"/><path d="M470 318h100v14H470z" fill="#ff8a57"/><rect x="440" y="314" width="34" height="13" rx="6" fill="#fff"/>
+    <!-- sala com piso-teto -->
+    <path d="M640 244h120v10l-10 14H650l-10-14z" fill="#fff"/><path d="M640 254h120l-10 14H650z" fill="#cfdfe5"/><path d="M652 258h96l-4 6h-88z" fill="#17384c"/>
+    <path d="M632 312h92v38h-92z" fill="#0b7d99"/><rect x="624" y="322" width="16" height="28" rx="7" fill="#096279"/><rect x="716" y="322" width="16" height="28" rx="7" fill="#096279"/><path d="M786 300h50v34h-50z" fill="#0b2233"/><path d="M778 338h66v12h-66z" fill="#8b3021"/>
+    <!-- loja -->
+    <path d="M764 392h70v82h-70z" fill="url(#vidro)"/><path d="M799 392v82" stroke="#fff" stroke-width="4"/><rect x="758" y="374" width="82" height="17" rx="5" fill="#fff"/><path d="M764 386h70" stroke="#17384c" stroke-width="3"/>
+    <path d="M352 368h380v18H352z" fill="#b9ccd4"/><path d="M352 368h380v5H352z" fill="#e4eef1"/><path d="M392 386h40v5h-40zM502 386h40v5h-40zM648 386h40v5h-40z" fill="#17384c"/>
+    <path d="M364 424h86v50h-86zM478 440h90v34h-90z" fill="#fff"/><path d="M364 446h86M364 424h86" stroke="#17384c" stroke-width="4"/><path d="M372 430h12v14h-12zM390 434h10v10h-10zM408 428h14v16h-14zM374 454h16v18h-16zM400 458h12v14h-12z" fill="#ff8a57"/><path d="M474 434h98v7h-98z" fill="#8b3021"/>
+    <use href="#pessoa" x="582" y="404" width="26" height="70" color="#ffb347"/><use href="#pessoa" x="690" y="404" width="26" height="70" color="#ff6b35"/>
+    <g class="ar"><path d="M432 144c-10 18-40 14-50 44"/><path d="M473 144v24"/><path d="M514 144c10 18 40 14 50 44"/><path d="M658 158c0 18-8 20-8 40"/><path d="M727 158v38"/><path d="M796 158c0 18 8 20 8 40"/><path d="M396 284c0 16-10 20-10 44"/><path d="M426 284c4 14 20 14 34 24"/><path d="M670 274c-4 14-14 16-18 32"/><path d="M730 274c6 16 26 16 34 44"/><path d="M412 396v24"/><path d="M522 396v32"/><path d="M668 396c0 18 -10 24-10 56"/><path d="M776 398v66"/><path d="M788 398v66"/><path d="M810 398v66"/><path d="M822 398v66"/></g>
+    <path d="M0 478h1200v22H0z" fill="#0b2233"/>
+    <g class="rotulos" id="rotulos"></g>
+  </svg>
+</section>
+
+<section id="produtos" class="band">
+  <div class="cab"><h2>Equipamentos para cada tipo de ambiente</h2><div class="filtros" id="filtros" role="group" aria-label="Filtrar produtos"></div></div>
+  <div class="grade" id="grade"></div>
+  <div class="ver"><a class="btn escuro" href="portfolio.html">Ver portfólio com fichas técnicas</a><p>As capacidades são as usuais do mercado para cada tipo de equipamento.</p></div>
+</section>
+
+<section id="calculadora" class="calc">
+  <div class="band duas">
+    <form id="fbtu">
+      <h2>Quantos BTU o seu ambiente precisa?</h2>
+      <div class="par"><label for="area">Área do ambiente<span class="un"><input id="area" type="number" inputmode="decimal" min="4" max="500" value="20"><i>m²</i></span></label>
+      <label for="pes">Pessoas no ambiente<input id="pes" type="number" inputmode="numeric" min="1" max="200" value="2"></label></div>
+      <label for="ele">Aparelhos que geram calor (TV, computador)<input id="ele" type="number" inputmode="numeric" min="0" max="100" value="1"></label>
+      <fieldset><legend>Sol no ambiente</legend><div class="opcoes"><label><input type="radio" name="sol" value="600" checked id="sol1"><span>Só de manhã ou sombra</span></label><label><input type="radio" name="sol" value="800" id="sol2"><span>À tarde ou o dia todo</span></label></div></fieldset>
+    </form>
+    <div class="res" aria-live="polite">
+      <p>Capacidade recomendada</p>
+      <strong id="btu"></strong>
+      <div class="escala" id="escala" aria-hidden="true"></div>
+      <p id="btud"></p>
+      <button class="btn escuro" id="addbtu" type="button">Levar para o orçamento</button>
+      <small>Estimativa para ambientes residenciais e comerciais simples. A visita técnica confirma o valor.</small>
+    </div>
+  </div>
+</section>
+
+<section class="chamada">
+  <div class="band duas">
+    <div><h2>Dimensione um chiller para o seu projeto</h2>
+    <p>Escolha a aplicação e preencha a ficha técnica. O formulário pergunta só o que importa para cada caso, calcula a carga em TR quando você informa vazão e temperaturas, e mostra o que ainda falta levantar.</p></div>
+    <div class="apps"><a href="chiller.html?tipo=hospital"><b>Hospital</b><span>Leitos, centro cirúrgico, UTI, exames de imagem e reserva</span></a><a href="chiller.html?tipo=industria"><b>Indústria</b><span>Processo, fluido, vazão, temperaturas e tolerância</span></a><a href="chiller.html?tipo=shopping"><b>Shopping</b><span>Área de lojas, praça de alimentação, público e horário de ponta</span></a></div>
+  </div>
+</section>
+
+<section id="servicos" class="band">
+  <h2>Do projeto à manutenção</h2>
+  <ol class="etapas">
+    <li><h3>Projeto</h3><p>Visita técnica, cálculo de carga térmica e escolha do sistema, com desenho de dutos, tubulação e pontos elétricos.</p></li>
+    <li><h3>Instalação</h3><p>Suportes, linha frigorígena, dreno, vácuo e teste de vazamento antes de liberar o equipamento.</p></li>
+    <li><h3>Manutenção</h3><p>Limpeza de filtros e serpentinas, medição de pressões e corrente, e troca de peças antes da falha.</p></li>
+    <li><h3>Conserto</h3><p>Diagnóstico de aparelho que não gela, pinga, faz barulho ou desarma, com orçamento antes do reparo.</p></li>
+  </ol>
+</section>
+
+<section class="pmoc">
+  <div class="band duas">
+    <h2>Seu prédio precisa de PMOC?</h2>
+    <div><p>A <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13589.htm">Lei 13.589/2018</a> exige um Plano de Manutenção, Operação e Controle nos edifícios de uso público e coletivo com ambientes climatizados artificialmente. Entram lojas, clínicas, escolas, escritórios e academias.</p>
+    <button class="btn escuro" type="button" data-servico="PMOC (plano de manutenção)">Incluir PMOC no orçamento</button></div>
+  </div>
+</section>
+
+<section id="duvidas" class="band duas">
+  <h2>Dúvidas frequentes</h2>
+  <div class="faq">
+    <details open><summary>Inverter vale a pena?</summary><p>Vale mais quanto mais horas o aparelho fica ligado. O inverter reduz a rotação ao chegar na temperatura, em vez de desligar e religar, e por isso gasta menos e oscila menos.</p></details>
+    <details><summary>Posso escolher um aparelho maior para gelar mais rápido?</summary><p>Não é o ideal. Um aparelho muito acima da necessidade liga e desliga demais, retira menos umidade do ar e custa mais. Um pequeno demais trabalha sem parar.</p></details>
+    <details><summary>Qual a diferença entre BTU/h e TR?</summary><p>As duas medem capacidade de resfriamento. Uma TR (tonelada de refrigeração) equivale a 12.000 BTU/h, ou cerca de 3,5 kW. Aparelhos menores usam BTU/h e sistemas maiores usam TR.</p></details>
+    <details><summary>De quanto em quanto tempo devo limpar os filtros?</summary><p>Em casa, uma vez por mês durante o uso é uma boa referência. Ambientes com muita gente, poeira ou gordura pedem intervalos menores, definidos no plano de manutenção.</p></details>
+    <details><summary>O ar-condicionado renova o ar do ambiente?</summary><p>A maioria dos splits apenas recircula o ar. Onde há muitas pessoas, é preciso um sistema próprio de ar externo filtrado.</p></details>
+  </div>
+</section>
+
+<section id="orcamento" class="orc">
+  <div class="band duas">
+    <div><h2>Peça seu orçamento</h2><div id="lista"></div>
+      <dl><dt>Telefone</dt><dd data-c="telefone">(00) 0000-0000</dd><dt>E-mail</dt><dd data-c="email">contato@suaempresa.example</dd><dt>Endereço</dt><dd data-c="endereco">Rua Exemplo, 000, Sua Cidade</dd><dt>Horário</dt><dd data-c="horario">Segunda a sexta, das 8h às 18h</dd></dl></div>
+    <form id="forc">
+      <label for="nome">Seu nome<input id="nome" required autocomplete="name"></label>
+      <div class="par"><label for="cidade">Cidade e bairro<input id="cidade" required></label><label for="local">Tipo de local<select id="local"><option>Casa ou apartamento</option><option>Loja ou escritório</option><option>Indústria ou galpão</option><option>Hospital ou clínica</option><option>Condomínio</option></select></label></div>
+      <label for="serv">O que você precisa<select id="serv"><option>Comprar e instalar</option><option>Só comprar</option><option>Só instalar</option><option>Manutenção ou conserto</option><option>PMOC (plano de manutenção)</option></select></label>
+      <label for="msg">Detalhes<textarea id="msg" rows="4" placeholder="Metragem, andar, prazo"></textarea></label>
+      <div class="acoes"><button class="btn quente" value="whats">Enviar pelo WhatsApp</button><button class="btn vazado" value="email">Enviar por e-mail</button></div>
+      <p class="nota">O pedido abre pronto no seu aplicativo. Você revisa antes de enviar.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="band rodape"><span data-c="nome">Sua Empresa</span><nav aria-label="Rodapé"><a href="portfolio.html">Portfólio de produtos</a><a href="chiller.html">Dimensionar chiller</a><a href="#servicos">Serviços</a><a href="#orcamento">Orçamento</a></nav><small>Site de demonstração. Nome e contatos são provisórios.</small><span class="versao"></span></footer>
+<script src="versao.js"></script><script src="config.js"></script><script src="comum.js"></script><script src="produtos.js"></script><script src="app.js"></script>
+</body>
+</html>

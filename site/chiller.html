@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dimensionamento de chiller</title>
+<meta name="description" content="Ficha técnica para dimensionar um chiller para hospital, indústria, shopping ou outro prédio.">
+<meta name="theme-color" content="#ffb27d">
+<link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="pular" href="#ficha">Ir para o formulário</a>
+<header class="topo band">
+  <a class="marca" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="icone.svg#i"/></svg><span data-c="nome">Sua Empresa</span></a>
+  <nav id="menu" aria-label="Principal"><a href="./#produtos">Produtos</a><a href="portfolio.html">Portfólio</a><a href="./#calculadora">Calcular BTU</a><a href="chiller.html" aria-current="page">Chiller</a><a href="./#servicos">Serviços</a><a href="./#duvidas">Dúvidas</a></nav>
+  <a class="btn escuro" href="./">Voltar</a>
+  <button class="abrir" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 6h20M3 13h20M3 20h20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+</header>
+<main>
+<section class="ficha-topo"><div class="band">
+  <div class="txt"><h1>Dimensionamento de chiller</h1><p>Preencha o que você já sabe. O que ficar em branco entra na lista de itens a levantar, e a equipe técnica completa com você.</p></div>
+  <svg viewBox="0 0 600 270" role="img" aria-label="Chiller ligado ao prédio: a água sai gelada e volta mais quente">
+    <path d="M0 250h600v20H0z" fill="#0b2233"/>
+    <path d="M250 124h170v-30h50M250 194h150v-20h70" fill="none" stroke="#0b2233" stroke-width="22" opacity=".18" transform="translate(4 8)"/>
+    <path d="M250 124h170v-30h60" fill="none" stroke="#00a7c7" stroke-width="18"/><path d="M250 198h150v-20h80" fill="none" stroke="#a83f2a" stroke-width="18"/>
+    <path class="jato" d="M258 124h162v-30h46" style="stroke-width:4"/><path class="jato" d="M474 178h-74v20H258" style="stroke-width:4"/>
+    <path d="M470 20h130v230H470z" fill="#fff"/><path d="M490 40h40v34h-40zM546 40h40v34h-40zM490 92h40v34h-40zM546 92h40v34h-40zM490 144h40v34h-40zM546 144h40v34h-40z" fill="#a9e8f2"/><path d="M516 198h44v52h-44z" fill="#17384c"/>
+    <path d="M14 236h256v14H14z" fill="#17384c"/><path d="M20 72h236v164H20z" fill="#fff"/><path d="M226 72h30v164h-30z" fill="#cfdfe5"/><path d="M20 72h236v10H20z" fill="#e4eef1"/>
+    <path d="M32 58h56v14H32zM100 58h56v14h-56zM168 58h56v14h-56z" fill="#17384c"/><path d="M32 60h56M100 60h56M168 60h56" stroke="#9fc6d6" stroke-width="3"/>
+    <path d="M34 96h84v62H34z" fill="#b9ccd4"/><path d="M34 106h84M34 116h84M34 126h84M34 136h84M34 146h84" stroke="#7f9ba8" stroke-width="3"/>
+    <rect x="34" y="176" width="180" height="44" rx="22" fill="#00a7c7"/><path d="M54 186h140" stroke="#7fdcec" stroke-width="5" stroke-linecap="round"/><rect x="132" y="96" width="82" height="62" rx="4" fill="#24526b"/><path d="M144 112h34M144 124h52M144 136h44" stroke="#5fd6ea" stroke-width="4" stroke-linecap="round"/>
+    <g font-size="17" font-weight="650" fill="#0b2233"><text x="284" y="104">Água gelada</text><text x="284" y="232">Retorno</text></g>
+  </svg>
+</div></section>
+<div class="band ficha">
+  <form id="ficha" novalidate></form>
+  <aside class="painel" aria-label="Resumo da ficha">
+    <h2>Carga estimada</h2>
+    <strong id="tr">– TR</strong>
+    <p id="trd"></p>
+    <div class="barra"><i id="prog"></i></div>
+    <p id="progd"></p>
+    <ul id="falta"></ul>
+  </aside>
+</div>
+</main>
+<footer class="band rodape"><span data-c="nome">Sua Empresa</span><nav aria-label="Rodapé"><a href="./">Início</a><a href="portfolio.html">Portfólio de produtos</a><a href="./#orcamento">Orçamento</a></nav><small>Site de demonstração. Nome e contatos são provisórios.</small><span class="versao"></span></footer>
+<div id="impressa"></div>
+<script src="versao.js"></script><script src="config.js"></script><script src="comum.js"></script><script src="chiller.js"></script>
+</body>
+</html>
